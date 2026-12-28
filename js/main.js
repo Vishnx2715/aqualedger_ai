@@ -22,13 +22,19 @@
     root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
     paintTheme();
   };
+  const hamburgerIcon =
+      '<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
+    closeIcon =
+      '<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
   function closeMenu() {
     nav.classList.remove("open");
+    menu.innerHTML = hamburgerIcon;
     menu.setAttribute("aria-expanded", "false");
     menu.setAttribute("aria-label", "Open navigation");
   }
   menu.onclick = () => {
     const open = nav.classList.toggle("open");
+    menu.innerHTML = open ? closeIcon : hamburgerIcon;
     menu.setAttribute("aria-expanded", String(open));
     menu.setAttribute(
       "aria-label",
@@ -38,6 +44,15 @@
   nav
     .querySelectorAll("a")
     .forEach((a) => a.addEventListener("click", closeMenu));
+  document.addEventListener("click", (e) => {
+    if (
+      nav.classList.contains("open") &&
+      !nav.contains(e.target) &&
+      !menu.contains(e.target)
+    ) {
+      closeMenu();
+    }
+  });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       closeMenu();
