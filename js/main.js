@@ -32,7 +32,8 @@
     menu.setAttribute("aria-expanded", "false");
     menu.setAttribute("aria-label", "Open navigation");
   }
-  menu.onclick = () => {
+  menu.addEventListener("click", (e) => {
+    e.stopPropagation();
     const open = nav.classList.toggle("open");
     menu.innerHTML = open ? closeIcon : hamburgerIcon;
     menu.setAttribute("aria-expanded", String(open));
@@ -40,15 +41,15 @@
       "aria-label",
       open ? "Close navigation" : "Open navigation",
     );
-  };
+  });
   nav
     .querySelectorAll("a")
     .forEach((a) => a.addEventListener("click", closeMenu));
   document.addEventListener("click", (e) => {
     if (
       nav.classList.contains("open") &&
-      !nav.contains(e.target) &&
-      !menu.contains(e.target)
+      !e.target.closest("#navlinks") &&
+      !e.target.closest("#menu")
     ) {
       closeMenu();
     }

@@ -1425,10 +1425,17 @@ input[type="range"] {
   .menu-btn {
     display: grid;
     position: relative;
+    min-width: 42px;
+    min-height: 42px;
+    -webkit-tap-highlight-color: transparent;
     transition:
       background 0.2s,
       border-color 0.2s,
       transform 0.2s;
+  }
+
+  .menu-btn svg {
+    pointer-events: none;
   }
 
   .menu-btn[aria-expanded="true"] {
