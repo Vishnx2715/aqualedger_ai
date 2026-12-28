@@ -70,7 +70,7 @@
     const y = window.scrollY,
       max = document.documentElement.scrollHeight - innerHeight;
     $("progress").style.width = (max > 0 ? (100 * y) / max : 0) + "%";
-    if (!reduced.matches && innerWidth > 760) {
+    if (!reduced.matches && innerWidth > 900) {
       $("visualInner").style.setProperty(
         "--scroll-shift",
         Math.min(32, y * 0.055) + "px",
