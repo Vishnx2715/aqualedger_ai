@@ -855,32 +855,61 @@ input[type="range"] {
 }
 .socials {
   display: flex;
-  gap: 9px;
+  flex-wrap: wrap;
+  gap: 8px;
   margin-top: auto;
 }
 .socials a,
 .disabled-social {
-  width: 37px;
-  height: 37px;
-  border-radius: 50%;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 999px;
   border: 1px solid var(--line);
-  display: grid;
-  place-items: center;
+  background: var(--bg);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
   transition:
     transform 0.2s,
-    background 0.2s;
+    background 0.2s,
+    border-color 0.2s;
 }
 .socials a:hover {
   background: var(--soft);
-  transform: translateY(-3px);
+  transform: translateY(-2px);
   border-color: var(--accent);
 }
 .socials svg {
-  width: 17px;
-  height: 17px;
+  width: 15px;
+  height: 15px;
+  flex: none;
 }
 .disabled-social {
   opacity: 0.4;
+}
+.team-github-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 26px;
+  padding: 12px 18px;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+.team-github-note svg {
+  width: 16px;
+  height: 16px;
+  color: var(--accent);
+  flex: none;
 }
 .roadmap {
   background: var(--soft);
