@@ -5,9 +5,6 @@
 **Hackathon:** HackSprint 3.0  
 **Track:** Agrotech  
 **Domain:** Artificial Intelligence, IoT Simulation, Digital Twin and Sustainable Agriculture  
-**Team Size:** 5 members  
-**Development Duration:** 36 hours  
-**Project Type:** Software-only with simulated IoT hardware
 
 ---
 
