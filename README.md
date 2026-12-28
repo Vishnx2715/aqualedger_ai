@@ -355,13 +355,13 @@ Potential deployment partners include Panchayats, FPOs, agricultural cooperative
 
 ## 19. Team Roles — Five Members
 
-| Member | Role | Responsibility |
+| Member | Role | Responsibilities |
 | :--- | :--- | :--- |
-| Member 1 | Team Lead & Backend Developer | Architecture, APIs, database and deployment |
-| Member 2 | AI/ML & Optimisation Engineer | Allocation algorithms, prediction and AI agents |
-| Member 3 | Frontend & UI/UX Developer | Dashboards, interfaces and visualisation |
-| Member 4 | Digital Twin & IoT Simulation Engineer | Virtual sensors, pumps, valves and fault simulation |
-| Member 5 | Data & Integration Engineer | APIs, datasets, voice assistant, testing and validation |
+| Vishnu Vardhan V N | Team Lead, Digital Twin & IoT Simulation Engineer | System architecture, team coordination, digital twin, virtual sensors, pump and valve simulation, fault handling. |
+| Saranya A | Backend Developer | API development, database management, authentication, water-credit ledger, offline synchronisation and deployment. |
+| Yeshwanthear S | AI/ML & Optimisation Engineer | Agentic AI, crop water demand prediction, fair allocation algorithms, irrigation scheduling and drought management. |
+| Monishka S | Technical Research & Development Engineer | Technical research, dataset collection, external API integration, agricultural model validation, system testing and documentation. |
+| Surekha M | Frontend & UI/UX Developer | Farmer dashboard, admin portal, interactive visualisation, responsive design, voice assistant interface and frontend integration. |
 
 ---
 
