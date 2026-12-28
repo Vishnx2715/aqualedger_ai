@@ -857,27 +857,28 @@ input[type="range"] {
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
-  gap: 6px;
+  justify-content: space-between;
+  gap: 8px;
   margin-top: auto;
   width: 100%;
   min-width: 0;
 }
 .socials a,
 .disabled-social {
-  height: 34px;
-  padding: 0 9px;
+  height: 38px;
+  padding: 0 11px;
   border-radius: 999px;
   border: 1px solid var(--line);
   background: var(--bg);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  font-size: 0.7rem;
+  gap: 6px;
+  font-size: 0.78rem;
   font-weight: 600;
   line-height: 1;
   white-space: nowrap;
-  flex: 0 1 auto;
+  flex: 1 1 auto;
   min-width: 0;
   transition:
     transform 0.2s,
@@ -890,8 +891,8 @@ input[type="range"] {
   border-color: var(--accent);
 }
 .socials svg {
-  width: 13px;
-  height: 13px;
+  width: 15px;
+  height: 15px;
   flex: none;
 }
 @media (max-width: 430px) {
@@ -900,14 +901,14 @@ input[type="range"] {
   }
   .socials a,
   .disabled-social {
-    height: 32px;
+    height: 34px;
     padding: 0 7px;
     gap: 4px;
-    font-size: 0.64rem;
+    font-size: 0.7rem;
   }
   .socials svg {
-    width: 12px;
-    height: 12px;
+    width: 13px;
+    height: 13px;
   }
 }
 .disabled-social {
